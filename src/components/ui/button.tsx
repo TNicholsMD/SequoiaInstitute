@@ -16,6 +16,9 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        lichen: "bg-lichen text-forest shadow-sm hover:bg-forest-foreground",
+        "outline-light":
+          "border border-forest-foreground/40 text-forest-foreground hover:bg-forest-foreground/10",
       },
       size: {
         default: "h-9 px-4 py-2",
